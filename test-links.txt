@@ -1,0 +1,4 @@
+# Stable test URLs for manually smoke-testing the executable.
+# Replace or extend with your own search URLs.
+https://example.com
+https://www.example.com/about
